@@ -5,22 +5,40 @@ import { ImageWithFallback } from "./figma/ImageWithFallback";
 export function Services() {
   const services = [
     {
-      title: "Organizational Transformation",
-      description: "Complete organizational restructuring and process optimization to improve efficiency and performance.",
-      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop",
-      features: ["Change Management", "Process Optimization", "Cultural Alignment", "Performance Metrics"]
-    },
-    {
-      title: "Leadership Coaching",
-      description: "One-on-one executive coaching and leadership development programs for senior management.",
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=250&fit=crop",
-      features: ["Executive Coaching", "Leadership Skills", "Decision Making", "Team Building"]
-    },
-    {
-      title: "Strategic Planning",
-      description: "Comprehensive strategic planning sessions to define vision, goals, and actionable roadmaps.",
+      title: "Démarche systémique",
+      description:
+        "Une approche stratégique, tactique et engagée qui relie les acteurs, les enjeux et les dynamiques humaines.",
       image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=250&fit=crop",
-      features: ["Vision Development", "Goal Setting", "Market Analysis", "Implementation Planning"]
+      features: [
+        "Vision globale de la structure",
+        "Interactions au cœur du changement",
+        "Alignement stratégie et action",
+        "Clarté des objectifs"
+      ]
+    },
+    {
+      title: "Relations comme levier",
+      description:
+        "Nous utilisons la qualité des relations comme moteur de transformation et catalyseur d'engagement.",
+      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop",
+      features: [
+        "Co-construction avec les équipes",
+        "Renforcement de la coopération",
+        "Climat de confiance durable",
+        "Intelligence collective activée"
+      ]
+    },
+    {
+      title: "Action concrète & impact",
+      description:
+        "Nous intervenons aux côtés du client pour produire le changement de manière pragmatique et mesurable.",
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=250&fit=crop",
+      features: [
+        "Réduction des résistances",
+        "Accompagnement terrain",
+        "Focus sur le comment",
+        "Résultats visibles et durables"
+      ]
     }
   ];
 
@@ -36,11 +54,11 @@ export function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl lg:text-4xl mb-6 text-foreground">
-            Our Services
+            Notre fonctionnement
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            We offer comprehensive coaching services tailored to your specific transformation needs, 
-            from strategic planning to cultural change management.
+            Une démarche systémique et relationnelle, ancrée dans l'action, pour des transformations
+            durables et mesurables.
           </p>
         </div>
         
@@ -66,7 +84,7 @@ export function Services() {
                   ))}
                 </ul>
                 <Button variant="outline" className="w-full">
-                  Learn More
+                  En savoir plus
                 </Button>
               </div>
             </Card>

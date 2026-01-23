@@ -1,53 +1,84 @@
-import { Card } from "./ui/card";
+﻿import { Card } from "./ui/card";
 
 export function About() {
+  const dnaItems = [
+    {
+      title: "Notre mission",
+      description:
+        "En plaçant l'humain et l'agilité au cœur des organisations, nous permettons à nos clients de vivre toute transformation organisationnelle et technologique dans le bien-être et la résilience."
+    },
+    {
+      title: "Notre vocation",
+      description: "Accompagnateur du changement dans le bien-être et la performance."
+    },
+    {
+      title: "Notre vision",
+      description: "PRO ACT, l'un des acteurs majeurs dans la transformation des organisations."
+    }
+  ];
+
   const values = [
     {
-      title: "Strategic Vision",
-      description: "We help you develop clear, actionable strategies that align with your business goals and market opportunities."
+      title: "Proximité client",
+      description:
+        "Nous nous alignons à la culture de la structure et co-construisons des solutions sur mesure avec vos équipes."
     },
     {
-      title: "Cultural Transformation",
-      description: "Transform your organizational culture to support innovation, growth, and sustainable success."
+      title: "Diversité",
+      description:
+        "Nous valorisons la diversité de pensée, d'expérience et de milieux pour nourrir la créativité et l'émergence d'idées nouvelles."
     },
     {
-      title: "Leadership Development",
-      description: "Develop strong leaders at every level who can drive change and inspire their teams."
-    },
-    {
-      title: "Measurable Results",
-      description: "Every engagement is designed to deliver tangible, measurable improvements to your business performance."
+      title: "L'art d'innovation",
+      description:
+        "Nous croyons au potentiel individuel et à l'innovation collective, avec une démarche systémique et collaborative qui catalyse le changement."
     }
   ];
 
   return (
-    <section id="about" className="py-20 bg-background relative">
+    <section id="about" className="py-16 bg-background relative">
       {/* Subtle background accent */}
       <div className="absolute top-0 right-0 w-1/4 h-full bg-gradient-to-l from-secondary/30 to-transparent"></div>
-      
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl lg:text-4xl mb-6 text-foreground">
-            Driving Transformation Through Expert Coaching
-          </h2>
+        <div className="text-center mb-12">
+          <h2 className="text-3xl lg:text-4xl mb-6 text-foreground">Notre ADN</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            At Proact, we believe that sustainable business transformation requires more than just strategy – 
-            it requires a fundamental shift in how organizations think, operate, and evolve. Our proven 
-            methodology combines strategic insight with practical implementation to deliver lasting results.
+            Notre ADN s'articule autour d'une mission claire, d'une vocation affirmée et d'une vision ambitieuse
+            de la transformation des organisations.
           </p>
         </div>
-        
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {values.map((value, index) => (
-            <Card key={index} className="p-6 text-center hover:shadow-lg transition-shadow bg-gradient-to-b from-card to-secondary/20 border-border">
-              <div className="w-12 h-12 mx-auto mb-4 bg-secondary rounded-lg flex items-center justify-center">
-                <div className="w-6 h-6 bg-primary rounded"></div>
-              </div>
-              <h3 className="mb-3 text-foreground">{value.title}</h3>
-              <p className="text-muted-foreground leading-relaxed">{value.description}</p>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          {dnaItems.map((item, index) => (
+            <Card
+              key={index}
+              className="p-6 text-left hover:shadow-lg transition-shadow bg-gradient-to-b from-card to-secondary/20 border-border"
+            >
+              <h3 className="mb-3 text-foreground">{item.title}</h3>
+              <p className="text-muted-foreground leading-relaxed">{item.description}</p>
             </Card>
           ))}
         </div>
+
+        <div className="mt-16">
+          <div className="text-center mb-10">
+            <h3 className="text-2xl lg:text-3xl text-foreground">Nos valeurs</h3>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            {values.map((value, index) => (
+              <Card
+                key={index}
+                className="p-6 text-left hover:shadow-lg transition-shadow bg-card/80 backdrop-blur-sm border-border"
+              >
+                <h4 className="mb-3 text-foreground">{value.title}</h4>
+                <p className="text-muted-foreground leading-relaxed">{value.description}</p>
+              </Card>
+            ))}
+          </div>
+        </div>
+
+        
       </div>
     </section>
   );

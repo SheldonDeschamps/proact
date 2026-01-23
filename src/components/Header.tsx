@@ -7,28 +7,24 @@ export function Header() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <h1 className="text-primary text-2xl">Proact</h1>
+            <a href="#/" className="text-primary text-2xl">
+              Proact
+            </a>
           </div>
           
           {/* Navigation */}
           <nav className="hidden md:flex space-x-8">
-            <a href="#about" className="text-foreground hover:text-primary transition-colors">
-              About
+            <a href="#/" className="text-foreground hover:text-primary transition-colors">
+              Accueil & ADN
             </a>
-            <a href="#services" className="text-foreground hover:text-primary transition-colors">
-              Services
-            </a>
-            <a href="#team" className="text-foreground hover:text-primary transition-colors">
-              Team
-            </a>
-            <a href="#contact" className="text-foreground hover:text-primary transition-colors">
-              Contact
+            <a href="#/fonctionnement" className="text-foreground hover:text-primary transition-colors">
+              Fonctionnement & Équipe
             </a>
           </nav>
           
           {/* CTA Button */}
-          <Button className="hidden md:inline-flex">
-            Get Started
+          <Button asChild className="hidden md:inline-flex">
+            <a href="mailto:yproact@gmail.com">Nous contacter</a>
           </Button>
           
           {/* Mobile menu button */}
